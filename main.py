@@ -15,6 +15,9 @@ ENTRY = (
 
 
 def main() -> None:
+    # One line on purpose: the bounty asks for a single excuse, and a
+    # fixed string with no clock, randomness, or input keeps every run
+    # byte-identical, so the output is reproducible by design.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
         f.write(ENTRY + "\n")
